@@ -175,7 +175,7 @@ Response: {
 ```bash
 POST http://localhost:5003/api/avatar/authenticate
 Headers: Content-Type: application/json
-Body: {"username": "OASIS_ADMIN", "password": "Uppermall1!"}
+Body: {"username": "OASIS_ADMIN", "password": "<SITE_AVATAR_PASSWORD>"}
 
 Expected: ✅ 200 OK with JWT token
 ```
@@ -341,7 +341,7 @@ The new logging uses `LoggingManager.Log()` with `LogType.Debug` and `LogType.Wa
 **Swagger UI:** http://localhost:5003/swagger  
 **Test Credentials:**
 - Username: `OASIS_ADMIN`
-- Password: `Uppermall1!`
+- Password: `<SITE_AVATAR_PASSWORD>`
 - Avatar ID: `1f7ac7f4-6b52-4119-aa00-280a52d4d5b1`
 
 **Related Files:**

@@ -17,6 +17,7 @@ Usage:
     python a2a_solana_payment_demo.py
 """
 
+import os
 import requests
 import json
 import time
@@ -35,7 +36,7 @@ LAMPORTS_PER_SOL = 1_000_000_000  # 1 SOL = 1 billion lamports
 # Admin wallet from OASIS_DNA.json (SolanaOASIS.PublicKey)
 ADMIN_WALLET_ADDRESS = "6rF4zzvuBgM5RgftahPQHuPfp9WmVLYkGn44CkbRijfv"
 ADMIN_USERNAME = "OASIS_ADMIN"  # Default admin username
-ADMIN_PASSWORD = "Uppermall1!"  # OASIS_ADMIN password
+ADMIN_PASSWORD = os.environ["SITE_AVATAR_PASSWORD"]  # OASIS_ADMIN password
 
 # Funding amount per agent wallet (in SOL)
 FUNDING_AMOUNT_SOL = 0.05  # 0.05 SOL per agent

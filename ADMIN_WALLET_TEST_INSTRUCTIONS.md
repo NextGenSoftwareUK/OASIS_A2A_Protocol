@@ -5,7 +5,7 @@ Test if the OASIS_ADMIN avatar is connected to the wallet address in OASIS_DNA.j
 
 ## Configuration
 - **Admin Username:** `OASIS_ADMIN`
-- **Admin Password:** `Uppermall1!`
+- **Admin Password:** `<SITE_AVATAR_PASSWORD>`
 - **Admin Wallet (from OASIS_DNA.json):** `6rF4zzvuBgM5RgftahPQHuPfp9WmVLYkGn44CkbRijfv`
 - **Funding Amount:** `0.1 SOL` per agent
 

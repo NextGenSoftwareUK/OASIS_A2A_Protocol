@@ -3,13 +3,14 @@
 Quick test to verify OASIS_ADMIN authentication and wallet connection
 """
 
+import os
 import requests
 import json
 import sys
 
 API_BASE_URL = "http://localhost:5003"
 ADMIN_USERNAME = "OASIS_ADMIN"
-ADMIN_PASSWORD = "Uppermall1!"
+ADMIN_PASSWORD = os.environ["SITE_AVATAR_PASSWORD"]
 ADMIN_WALLET_ADDRESS = "6rF4zzvuBgM5RgftahPQHuPfp9WmVLYkGn44CkbRijfv"
 
 def test_admin_auth():
